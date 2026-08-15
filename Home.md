@@ -1,0 +1,12 @@
+Welcome to the Pariyojana-Mobile-App- wiki!
+[_Footer.md](https://github.com/user-attachments/files/31097445/_Footer.md)
+[_Sidebar.md](https://github.com/user-attachments/files/31097451/_Sidebar.md)
+[Architecture-and-Design.md](https://github.com/user-attachments/files/31097454/Architecture-and-Design.md)
+[Building-and-Deployment-Guide.md](https://github.com/user-attachments/files/31097458/Building-and-Deployment-Guide.md)
+[BYOK-AI-Integration-Guide.md](https://github.com/user-attachments/files/31097461/BYOK-AI-Integration-Guide.md)
+[Contributing-and-Community.md](https://github.com/user-attachments/files/31097470/Contributing-and-Community.md)
+[FAQ-and-Troubleshooting.md](https://github.com/user-attachments/files/31097476/FAQ-and-Troubleshooting.md)
+[Feature-Modules-Guide.md](https://github.com/user-attachments/files/31097481/Feature-Modules-Guide.md)
+[Home.md](https://github.com/user-attachments/files/31097486/Home.md)
+[Roadmap-and-Status.md](https://github.com/user-attachments/files/31097491/Roadmap-and-Status.md)
+[Security-Architecture-and-Threat-Model.md](https://github.com/user-attachments/files/31097498/Security-Architecture-and-Threat-Model.md)
